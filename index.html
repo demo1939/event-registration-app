@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Event Registration</h1>
+        <p>Please register for our technology event.</p>
+        
+        <form id="registrationForm">
+            <div class="form-group">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" id="age" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="technology">Technology:</label>
+                <select id="technology">
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="React">React</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I accept the terms</label>
+            </div>
+            
+            <button type="submit" class="btn">Register</button>
+        </form>
+
+        <div id="message" class="message"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
